@@ -1,0 +1,13 @@
+{
+  "content": ["src/content/*.js", "src/page.mjs"],
+  "out": "src/fonts",
+  "families": [
+    { "name": "Rethink Sans", "file": "rethink-sans", "weight": "400 800",
+      "src": "node_modules/@fontsource-variable/rethink-sans/files/rethink-sans-{s}-wght-normal.woff2",
+      "fallback": { "local": "Arial", "wght": 400 } },
+    { "name": "Unbounded", "file": "unbounded", "weight": "200 900",
+      "src": "node_modules/@fontsource-variable/unbounded/files/unbounded-{s}-wght-normal.woff2",
+      "fallback": { "local": "Arial Black", "wght": 800 } }
+  ],
+  "preload": { "default": ["rethink-sans-latin.woff2", "unbounded-latin.woff2"] }
+}
