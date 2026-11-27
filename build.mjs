@@ -8,7 +8,7 @@ import { renderPage, render404 } from './src/page.mjs';
 
 const OUT = process.env.OUT || 'dist';
 // Absolute base for canonical, og:image, hreflang and the sitemap (SITE=https://example.com to override)
-const SITE = (process.env.SITE || "https://claudedeck.dev").replace(/\/$/, "");
+const SITE = (process.env.SITE || "https://loomo.dev").replace(/\/$/, "");
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(join(OUT, 'assets/js'), { recursive: true });
 

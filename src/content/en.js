@@ -3,9 +3,9 @@
 // panels are invented.
 export default {
   lang: 'en', locale: 'en', path: '/',
-  site: { name: 'Claude Deck', theme: '#e3e7eb', repo: 'https://github.com/matuskalis/claude-deck', author: 'https://github.com/matuskalis', siteRepo: 'https://github.com/matuskalis/claude-deck-site' },
+  site: { name: 'Loomo', theme: '#e3e7eb', repo: 'https://github.com/matuskalis/claude-deck', author: 'https://github.com/matuskalis', siteRepo: 'https://github.com/matuskalis/loomo-site' },
   meta: {
-    title: 'Claude Deck: every Claude Code session in your menu bar',
+    title: 'Loomo: every Claude Code session in your menu bar',
     description: 'A native macOS menu bar app that shows every running Claude Code session, the tool it is in, its context, your plan limits and what today has cost. Open source, MIT.',
   },
   ui: { skip: 'Skip to content', newTab: 'opens in a new tab' },
@@ -16,8 +16,8 @@ export default {
     primary: 'Build from source',
     secondary: 'View on GitHub',
     meta: 'Independent, open source · macOS 14+ · Swift 6.2 · no dependencies · MIT',
-    stageLabel: 'The Claude Deck menu, rebuilt in the browser. Four sessions and two background jobs: one session waits for Bash approval, one job is blocked on a question, a notification says so.',
-    note: 'Rebuilt in the browser. Sessions invented.',
+    stageLabel: 'The Loomo menu, rebuilt in the browser. Four sessions and two background jobs: one session waits for Bash approval, one job is blocked on a question, a notification says so.',
+    note: 'Rebuilt in the browser with the new name; v1.11.0 still shows Claude Deck. Sessions invented.',
   },
   tabs: {
     h2: 'Nothing scrolls, with three exceptions.',
@@ -53,7 +53,7 @@ export default {
     lead: 'Hook payloads carry everything: your prompt, the full tool input and the tool result. Every hook goes through a spool that keeps three fields.',
     kept: [['session_id', 'to attribute the event to a row'], ['tool_name', 'the label on the row'], ['message', 'on Notification and StopFailure only']],
     test: 'A test pushes a payload containing an API token and a private path through the real helper and asserts that neither appears in what it wrote.',
-    quote: 'Claude Deck never sends commands, answers questions, or approves tool use inside a Claude session on your behalf.',
+    quote: 'Loomo never sends commands, answers questions, or approves tool use inside a Claude session on your behalf.',
   },
   machine: {
     h2: 'Memory is phys_footprint, not RSS.',
@@ -65,7 +65,7 @@ export default {
     h2: 'Built from source, on purpose.',
     lead: 'There is no signed download, and there will not be one. You build it locally, so the bundle carries no quarantine attribute and Gatekeeper does not stand in the way.',
     code: ['git clone https://github.com/matuskalis/claude-deck', 'cd claude-deck', 'make install'],
-    after: 'make install builds the app and copies it to ~/Applications. Open it, then press Install hooks in the menu: a permission prompt changes nothing on disk, so a hook is the only signal.',
+    after: 'make install builds the app and copies it to ~/Applications as Claude Deck.app, its current bundle name. Open it, then press Install hooks in the menu: a permission prompt changes nothing on disk, so a hook is the only signal.',
     copy: 'Copy', copied: 'Copied',
   },
   cta: { h2: 'Read the source before you run it.', btn: 'Open the repository' },
@@ -73,5 +73,5 @@ export default {
     licence: 'MIT licence', github: 'GitHub', siteSource: 'Site source', made: 'Made by', author: 'Matúš Kališ',
     independent: 'An independent open-source project. Not made by or affiliated with Anthropic.',
   },
-  notFound: { title: 'Not found', h1: 'Nothing at this address.', text: 'The page may have moved.', back: 'Back to Claude Deck' },
+  notFound: { title: 'Not found', h1: 'Nothing at this address.', text: 'The page may have moved.', back: 'Back to Loomo' },
 };

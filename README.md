@@ -1,8 +1,8 @@
-# Claude Deck site
+# Loomo site
 
-The website of [Claude Deck](https://github.com/matuskalis/claude-deck), a macOS menu bar app that shows your Claude Code sessions at a glance.
+The website of Loomo, a macOS menu bar app that shows your Claude Code sessions at a glance. The app's source: https://github.com/matuskalis/claude-deck.
 
-Live: https://claudedeck.dev
+Live: https://loomo.dev
 
 All data shown in the hero panel is invented: session names, projects, numbers and prompts are made up for the demo.
 

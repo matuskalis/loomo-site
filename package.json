@@ -1,8 +1,8 @@
 {
-  "name": "claude-deck-site",
+  "name": "loomo-site",
   "version": "0.1.0",
   "type": "module",
-  "description": "The website of Claude Deck (claudedeck.dev).",
+  "description": "The website of Loomo (loomo.dev).",
   "scripts": {
     "build": "node build.mjs"
   },

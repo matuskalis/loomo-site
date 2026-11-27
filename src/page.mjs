@@ -1,4 +1,4 @@
-// Claude Deck landing page. head() keeps the plumbing (canonical, OG, optional noindex with NOINDEX=1);
+// Loomo landing page (the app's repo is still matuskalis/claude-deck). head() keeps the plumbing (canonical, OG, optional noindex with NOINDEX=1);
 // the menu panel is rebuilt in DOM from the app's own SwiftUI layout (Sources/ClaudeDeck/UI/*.swift on origin/main).
 // All session, project and job names in the panels are invented.
 import { icon } from './icons.mjs';
@@ -13,13 +13,13 @@ export const appIcon = (cls = 'appicon', id = `ig${++iconN}`) => `<svg class="${
 
 function head(c, o, notFound = false) {
   const url = o.SITE + c.path;
-  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Claude Deck', operatingSystem: 'macOS 14+', applicationCategory: 'DeveloperApplication', license: 'https://opensource.org/licenses/MIT', codeRepository: c.site.repo, author: { '@type': 'Person', name: 'Matúš Kališ', url: c.site.author } };
+  const ld = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Loomo', operatingSystem: 'macOS 14+', applicationCategory: 'DeveloperApplication', license: 'https://opensource.org/licenses/MIT', codeRepository: c.site.repo, author: { '@type': 'Person', name: 'Matúš Kališ', url: c.site.author } };
   return `<!doctype html>
 <html lang="${c.locale}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>${esc(notFound ? c.notFound.title + ' | Claude Deck' : c.meta.title)}</title>
+<title>${esc(notFound ? c.notFound.title + ' | Loomo' : c.meta.title)}</title>
 ${process.env.NOINDEX ? '<meta name="robots" content="noindex, nofollow">' : ''}
 ${notFound ? '' : `<meta name="description" content="${esc(c.meta.description)}">
 <link rel="canonical" href="${url}">
@@ -44,7 +44,7 @@ ${o.preload}
 function header(c) {
   return `<a class="skip" href="#main">${esc(c.ui.skip)}</a>
 <header class="top" id="top"><div class="top__in">
-  <a class="brand" href="${c.path}" aria-label="Claude Deck, home">${appIcon('brand__icon')}<span>Claude Deck</span></a>
+  <a class="brand" href="${c.path}" aria-label="Loomo, home">${appIcon('brand__icon')}<span>Loomo</span></a>
   <nav class="nav" aria-label="Sections"><ul>${c.nav.map(([h, t]) => `<li><a href="${h}">${esc(t)}</a></li>`).join('')}</ul></nav>
   ${ext(c, c.site.repo, 'GitHub', 'top__gh')}
 </div></header>`;
@@ -65,7 +65,7 @@ const SESSIONS = [
 ];
 
 const pill = (txt, s, key, hidden) => `<span class="dk-pill${hidden ? ' is-pending' : ''}" data-sev="${s}" data-pill="${key}">${txt}</span>`;
-const panelHead = pills => `<div class="dk-head"><b>Claude Deck</b><span class="dk-ver">v1.11.0</span><span class="dk-sp"></span>${pills}</div>`;
+const panelHead = pills => `<div class="dk-head"><b>Loomo</b><span class="dk-ver">v1.11.0</span><span class="dk-sp"></span>${pills}</div>`;
 const seg = on => `<div class="dk-seg">${['Sessions', 'Usage', 'Changelog', 'News'].map(t => `<span${t === on ? ' class="on"' : ''}>${t}</span>`).join('')}</div>`;
 const btn = t => `<span class="dk-btn">${t}</span>`;
 
@@ -118,7 +118,7 @@ const miniPanel = tab => {
 };
 
 /* macOS notification banners. Texts follow the README's notification table; names invented. */
-const banner = (ic, title, body, key = '') => `<div class="nb"${key ? ` data-nb="${key}"` : ''}>${appIcon('nb__app')}<div class="nb__t"><div class="nb__top"><span>Claude Deck</span><span>now</span></div><div class="nb__title">${icon[ic]}<b>${title}</b></div>${body ? `<div class="nb__body">${body}</div>` : ''}</div></div>`;
+const banner = (ic, title, body, key = '') => `<div class="nb"${key ? ` data-nb="${key}"` : ''}>${appIcon('nb__app')}<div class="nb__t"><div class="nb__top"><span>Loomo</span><span>now</span></div><div class="nb__title">${icon[ic]}<b>${title}</b></div>${body ? `<div class="nb__body">${body}</div>` : ''}</div></div>`;
 const BANNERS = [
   ['pause', 'tidepool-api needs you', 'Claude needs your permission to run Bash'],
   ['check', 'kiln-docs finished', 'kiln'],
@@ -185,7 +185,7 @@ function sections(c) {
 }</code></pre>
   </div>
   <p class="fine">${esc(c.records.test)}</p>
-  <blockquote class="pledge"><p>${esc(c.records.quote)}</p></blockquote>
+  <p class="pledge">${esc(c.records.quote)}</p>
 </div></section>
 
 <section class="machine" aria-labelledby="mach-h"><div class="wrap">
@@ -211,7 +211,7 @@ function sections(c) {
 function footer(c) {
   const f = c.footer;
   return `<footer class="foot"><div class="wrap foot__in">
-  <a class="brand" href="#top">${appIcon('brand__icon')}<span>Claude Deck</span></a>
+  <a class="brand" href="#top">${appIcon('brand__icon')}<span>Loomo</span></a>
   <ul class="foot__links"><li>${ext(c, c.site.repo + '/blob/main/LICENSE', f.licence)}</li><li>${ext(c, c.site.repo, f.github)}</li><li>${ext(c, c.site.siteRepo, f.siteSource)}</li><li><span>${f.made}</span> ${ext(c, c.site.author, f.author)}</li></ul>
   <p class="foot__ind">${esc(f.independent)}</p>
 </div></footer>`;

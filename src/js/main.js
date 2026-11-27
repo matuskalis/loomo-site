@@ -1,4 +1,4 @@
-// Claude Deck page. The signature: the rebuilt menu panel comes alive by itself on load (a session appears and
+// Loomo page. The signature: the rebuilt menu panel comes alive by itself on load (a session appears and
 // blocks on a permission prompt, a tool name ticks, a context ring fills, a background job blocks on a question,
 // a banner drops in). Reduced motion jumps straight to the final state. All names are invented.
 import { icon } from '../icons.mjs';
@@ -11,6 +11,9 @@ const fmt = s => (s < 60 ? `${s}s` : s < 3600 ? `${Math.floor(s / 60)}m${String(
 const sev = p => (p >= 90 ? 'crit' : p >= 75 ? 'warn' : 'ok');
 const parseTicks = s => { const m = s.match(/(?:(\d+)m)?(\d+)s/); return m ? (+(m[1] || 0)) * 60 + (+m[2]) : 0; };
 
+// Real iOS Safari mis-resolves 100cqw inside transform and the panel collapses to a sliver: scale by the measured box.
+const fitRO = new ResizeObserver(es => { for (const e of es) e.target.style.setProperty('--fit', String(e.target.clientWidth / 480)); });
+for (const f of $$('.fit')) fitRO.observe(f);
 signature($('[data-deck]'), $('.stage'));
 reveals();
 menubarCycle();
