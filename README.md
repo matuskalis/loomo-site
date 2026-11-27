@@ -1,6 +1,6 @@
 # Loomo site
 
-The website of Loomo, a macOS menu bar app that shows your Claude Code sessions at a glance. The app's source: https://github.com/matuskalis/claude-deck.
+The website of Loomo, a macOS menu bar app that shows your Claude Code sessions at a glance. The app's source: https://github.com/matuskalis/loomo.
 
 Live: https://loomo.dev
 

@@ -1,9 +1,9 @@
 // All copy. Every factual sentence is traced to the public README of matuskalis/claude-deck
-// (commit af1980c) or a source file. Session and project names in the
+// (commit af1980c; renamed matuskalis/loomo, 27 Nov 2026) or a source file. Session and project names in the
 // panels are invented.
 export default {
   lang: 'en', locale: 'en', path: '/',
-  site: { name: 'Loomo', theme: '#e3e7eb', repo: 'https://github.com/matuskalis/claude-deck', author: 'https://github.com/matuskalis', siteRepo: 'https://github.com/matuskalis/loomo-site' },
+  site: { name: 'Loomo', theme: '#e3e7eb', repo: 'https://github.com/matuskalis/loomo', author: 'https://github.com/matuskalis', siteRepo: 'https://github.com/matuskalis/loomo-site' },
   meta: {
     title: 'Loomo: every Claude Code session in your menu bar',
     description: 'A native macOS menu bar app that shows every running Claude Code session, the tool it is in, its context, your plan limits and what today has cost. Open source, MIT.',
@@ -17,7 +17,7 @@ export default {
     secondary: 'View on GitHub',
     meta: 'Independent, open source · macOS 14+ · Swift 6.2 · no dependencies · MIT',
     stageLabel: 'The Loomo menu, rebuilt in the browser. Four sessions and two background jobs: one session waits for Bash approval, one job is blocked on a question, a notification says so.',
-    note: 'Rebuilt in the browser with the new name; v1.11.0 still shows Claude Deck. Sessions invented.',
+    note: 'Loomo (formerly Claude Deck), rebuilt in the browser. Sessions invented.',
   },
   tabs: {
     h2: 'Nothing scrolls, with three exceptions.',
@@ -64,8 +64,8 @@ export default {
   install: {
     h2: 'Built from source, on purpose.',
     lead: 'There is no signed download, and there will not be one. You build it locally, so the bundle carries no quarantine attribute and Gatekeeper does not stand in the way.',
-    code: ['git clone https://github.com/matuskalis/claude-deck', 'cd claude-deck', 'make install'],
-    after: 'make install builds the app and copies it to ~/Applications as Claude Deck.app, its current bundle name. Open it, then press Install hooks in the menu: a permission prompt changes nothing on disk, so a hook is the only signal.',
+    code: ['git clone https://github.com/matuskalis/loomo', 'cd loomo', 'make install'],
+    after: 'make install builds the app and copies Loomo.app to ~/Applications. Open it, then press Install hooks in the menu: a permission prompt changes nothing on disk, so a hook is the only signal. Loomo (formerly Claude Deck) is built from source; the last tagged release is still v1.11.0.',
     copy: 'Copy', copied: 'Copied',
   },
   cta: { h2: 'Read the source before you run it.', btn: 'Open the repository' },

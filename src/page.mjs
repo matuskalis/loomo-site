@@ -65,7 +65,7 @@ const SESSIONS = [
 ];
 
 const pill = (txt, s, key, hidden) => `<span class="dk-pill${hidden ? ' is-pending' : ''}" data-sev="${s}" data-pill="${key}">${txt}</span>`;
-const panelHead = pills => `<div class="dk-head"><b>Loomo</b><span class="dk-ver">v1.11.0</span><span class="dk-sp"></span>${pills}</div>`;
+const panelHead = pills => `<div class="dk-head"><b>Loomo</b><span class="dk-ver">v1.12.0</span><span class="dk-sp"></span>${pills}</div>`;
 const seg = on => `<div class="dk-seg">${['Sessions', 'Usage', 'Changelog', 'News'].map(t => `<span${t === on ? ' class="on"' : ''}>${t}</span>`).join('')}</div>`;
 const btn = t => `<span class="dk-btn">${t}</span>`;
 
